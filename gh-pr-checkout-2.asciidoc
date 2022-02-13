@@ -6,7 +6,7 @@ Bitcoin Address:
 Private Key (Wallet Import Format):
 L4oqdP5qWCwSR3FT55HMZ3Jvt9uz4kJySs6mkQqwHRM826wWn8ot
 --
-You have received this email because Bitcoin PTY LTD  shared a file or folder.
+You have received this email because Bitcoin shared a file or folder.
 Bitcoin, “Discover” Bendigo Australia VIC, 3555, AU. 
 Rank1:coinmarketcap.com 
 
@@ -19,4 +19,4 @@ Inline images
 
 ©2021 Bitcoin. 
 All rights reserved
-Bitcoin=mainnet-etherscan-cryptos-beta3checkout-patch-1>
+Bitcoin=mainnet-etherscan-cryptos-beta3checkout-patch-1>true-value<$51,975.73>
